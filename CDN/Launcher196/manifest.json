@@ -8,7 +8,7 @@
         "size": 24992616
     },
     "winhttp.dll": {
-        "md5": "99b7490b45cb19d09353c7a2305fbc72",
+        "md5": "4f77e5211a7a18ba77a1a07c88b1ed6a",
         "size": 17920
     },
     "RustClient_Data/app.info": {
@@ -276,8 +276,8 @@
         "size": 118121
     },
     "RustClient_Data/Mono/EmbedRuntime/mono.dll": {
-        "md5": "bf4ba847b71d38bb078f2d9b28c532df",
-        "size": 2714472
+        "md5": "c7fb16a2881ef8b3677d6635c8dc938c",
+        "size": 2815336
     },
     "RustClient_Data/Mono/EmbedRuntime/MonoPosixHelper.dll": {
         "md5": "392d352e1715b6792920136a8cbdf1c2",
