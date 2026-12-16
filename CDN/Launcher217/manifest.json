@@ -16,12 +16,12 @@
         "size": 23964528
     },
     "winhttp.dll": {
-        "md5": "281e3d6f6ea05378738023940fd63240",
+        "md5": "ce0a077d20a5d94e91d7178567058230",
         "size": 17920
     },
     "MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll": {
-        "md5": "a20acc9ab6eb1b55598ef057ad4fa71d",
-        "size": 5039472
+        "md5": "d61f618b8498864b1053063541180012",
+        "size": 5141960
     },
     "MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll": {
         "md5": "afe8011d2940ab5d9b9233d3aa6aa15f",
