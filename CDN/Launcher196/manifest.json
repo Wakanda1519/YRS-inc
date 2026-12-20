@@ -7,6 +7,10 @@
         "md5": "87bbcee1fa1ae537c3ec5f963973e6a9",
         "size": 24992616
     },
+    "winhttp.dll": {
+        "md5": "ecca890f7310b9a1b62b64cadc2e714d",
+        "size": 17920
+    },
     "RustClient_Data/app.info": {
         "md5": "17d238c6035d987f486da133f43f9dd2",
         "size": 33
